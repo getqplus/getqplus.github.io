@@ -1,0 +1,31 @@
+:root{--p:#6d3fd6;--bg:#f3effc;--ink:#1d1633;--mut:#6b6480}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tajawal,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+a{color:var(--p)}
+header{background:#fff;box-shadow:0 2px 14px rgba(109,63,214,.1);position:sticky;top:0;z-index:5}
+.bar{max-width:880px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;color:var(--p);text-decoration:none}
+nav{display:flex;gap:14px;margin-inline-start:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--ink)}
+main{max-width:880px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:22px;padding:22px;margin:14px 0;box-shadow:0 8px 30px rgba(109,63,214,.12)}
+.hero{text-align:center;padding:30px 18px}
+.hero h1{font-size:34px;margin:6px 0;color:var(--p)}
+.btn{display:inline-block;background:var(--p);color:#fff!important;text-decoration:none;font-size:20px;font-weight:700;padding:14px 34px;border-radius:16px;margin:16px 0 6px}
+small,.mut{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.feat{background:#fff;border-radius:18px;padding:16px;box-shadow:0 6px 20px rgba(109,63,214,.1)}
+.feat .ic{font-size:30px}
+.feat h3{margin:4px 0;font-size:17px;color:var(--p)}
+.feat p{margin:0;font-size:14.5px}
+h2{color:var(--p);font-size:22px;margin:22px 0 6px}
+.note{background:var(--bg);border-radius:12px;padding:10px 14px;font-size:14px}
+ol,ul{padding-inline-start:22px}
+.post a.t{font-size:18px;font-weight:700;text-decoration:none}
+.tag{display:inline-block;background:var(--bg);color:var(--p);border-radius:20px;padding:0 12px;font-size:13px;margin-inline-end:6px}
+.phones{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.ph{width:150px;height:290px;border-radius:26px;border:6px solid #1d1633;background:#fff;overflow:hidden;position:relative;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:11px;text-align:center}
+.ph .top{background:var(--p);color:#fff;padding:8px;font-weight:700}
+.ph .row{margin:7px;background:var(--bg);border-radius:10px;padding:8px}
+.ph .dark{background:#14193a;color:#fff}
+footer{text-align:center;padding:24px 16px;font-size:14px;color:var(--mut)}
